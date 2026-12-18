@@ -1,6 +1,4 @@
-# Recognizing Road Users by Motion (CMSC 818V)
-
-Ojas Jagtap, Virali Kataria.
+# Recognizing Road Users by Motion
 
 A self-driving car must know what each nearby object is. Cameras are good at this in daylight but
 fail in the dark or when images blur. An object's motion is available in any lighting. We ask:
